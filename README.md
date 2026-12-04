@@ -51,5 +51,4 @@
 
 💬 I'm always interested in connecting with developers, collaborating on interesting projects, sharing knowledge, and exploring new opportunities.
 
-⭐ Thanks for visiting my GitHub profile!
 
