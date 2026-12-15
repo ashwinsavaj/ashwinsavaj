@@ -41,12 +41,6 @@
 
 ---
 
-### 💡 My Philosophy
-
-> 🌟 Great software is not just about writing code; it's about solving problems, building scalable systems, and creating meaningful impact.
-
----
-
 ### 🤝 Let's Connect & Collaborate!
 
 💬 I'm always interested in connecting with developers, collaborating on interesting projects, sharing knowledge, and exploring new opportunities.
